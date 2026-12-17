@@ -1,0 +1,10 @@
+{"seq": 1, "t_capture_ms": 1000.0, "t_vision_ms": 1004.2, "t_action_ms": 1008.5, "t_actuate_ms": 1011.2}
+{"seq": 2, "t_capture_ms": 1020.1, "t_vision_ms": 1024.0, "t_action_ms": 1028.8, "t_actuate_ms": 1031.0}
+{"seq": 3, "t_capture_ms": 1040.0, "t_vision_ms": 1044.1, "t_action_ms": 1048.4, "t_actuate_ms": 1050.9}
+{"seq": 4, "t_capture_ms": 1059.9, "t_vision_ms": 1064.3, "t_action_ms": 1068.9, "t_actuate_ms": 1071.5}
+{"seq": 5, "t_capture_ms": 1080.0, "t_vision_ms": 1084.2, "t_action_ms": 1088.6, "t_actuate_ms": 1091.1}
+{"seq": 6, "t_capture_ms": 1100.2, "t_vision_ms": 1104.5, "t_action_ms": 1109.1, "t_actuate_ms": 1111.7}
+{"seq": 7, "t_capture_ms": 1120.0, "t_vision_ms": 1124.1, "t_action_ms": 1128.7, "t_actuate_ms": 1131.3}
+{"seq": 8, "t_capture_ms": 1140.1, "t_vision_ms": 1144.4, "t_action_ms": 1149.0, "t_actuate_ms": 1151.6}
+{"seq": 9, "t_capture_ms": 1160.0, "t_vision_ms": 1164.0, "t_action_ms": 1168.5, "t_actuate_ms": 1170.8}
+{"seq": 10, "t_capture_ms": 1180.0, "t_vision_ms": 1184.2, "t_action_ms": 1188.6, "t_actuate_ms": 1191.2}
