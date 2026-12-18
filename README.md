@@ -9,6 +9,19 @@
 
 A zero-dependency pure-Python CLI for Unitree `G1 / R1 / Go2` teleoperation and DAQ engineers. Analyze recorded `JSONL` or `CSV` teleop timestamp logs to measure end-to-end `p50 / p95 / p99 / max` latency, missing frames, camera-vs-action sync skew, and `50 Hz` control-period pass rate before feeding episodes into VLA or imitation-learning training runs.
 
+
+<!-- R49_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_g1_boxing_sparring.webp" alt="Unitree G1 low-latency teleop motion profiling 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-im-teleop-latency-profiler">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_nav_avoidance_v05.webp" alt="Real-time control timing validation 2026"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-im-teleop-latency-profiler">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-im-teleop-latency-profiler">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-im-teleop-latency-profiler.git &amp;&amp; cd unitree-im-teleop-latency-profiler &amp;&amp; PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-im-teleop-latency-profiler"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-im-teleop-latency-profiler"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-im-teleop-latency-profiler"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-im-teleop-latency-profiler"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R49_2026_VISUAL_HERO:END -->
 ## Default Teleop Gate Thresholds (50 Hz Target)
 
 | Metric | Default Pass Gate | Warning / Reject Behavior |
